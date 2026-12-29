@@ -2,7 +2,7 @@
 
 **Data Ecosystem Specialist · Aviation** — Data Engineering · Data Science · Business Intelligence
 
-Nairobi, Kenya · Open to senior data and analytics roles
+Nairobi, Kenya · Open to senior data and analytics roles · [Portfolio](https://felixogutuodhiambo.github.io/felixodhiambo/) · [LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/)
 
 I build the data foundations and decision products airlines run on. Over 5½ years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
 
