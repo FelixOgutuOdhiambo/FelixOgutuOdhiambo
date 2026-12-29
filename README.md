@@ -6,7 +6,7 @@ Nairobi, Kenya · Open to senior data and analytics roles · [Portfolio](https:/
 
 I build the data foundations and decision products airlines run on. Over <!--years-->5.5<!--/years--> years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
 
-[LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/) · [Email](mailto:felixogutu889@gmail.com) · [Repositories](https://github.com/FelixOgutuOdhiambo?tab=repositories)
+[Download my CV](https://felixogutuodhiambo.github.io/felixodhiambo/documents/felix-ogutu-odhiambo-resume.pdf) · [Email](mailto:felixogutu889@gmail.com) · [Repositories](https://github.com/FelixOgutuOdhiambo?tab=repositories)
 
 ## What I do, end to end
 
@@ -47,4 +47,4 @@ End-to-end Microsoft Fabric pipeline and Power BI report on European aviation CO
 
 ## Education & certifications
 
-B.A.Sc. Statistics, Mount Kenya University · IATA Network, Fleet & Schedule Planning · Google Data Analytics Professional Certificate · Microsoft Fabric Analyst in a Day
+B.A.Sc. Statistics, Mount Kenya University · IATA Network, Fleet & Schedule Planning (passed with distinction) · Boeing Airline Planning Workshop · Google Data Analytics Professional Certificate · Fabric Analyst in a Day (Royal Cyber)
