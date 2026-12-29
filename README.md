@@ -4,7 +4,7 @@
 
 Nairobi, Kenya · Open to senior data and analytics roles · [Portfolio](https://felixogutuodhiambo.github.io/felixodhiambo/) · [LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/)
 
-I build the data foundations and decision products airlines run on. Over 5½ years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
+I build the data foundations and decision products airlines run on. Over <!--years-->5.5<!--/years--> years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
 
 [LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/) · [Email](mailto:felixogutu889@gmail.com) · [Repositories](https://github.com/FelixOgutuOdhiambo?tab=repositories)
 
