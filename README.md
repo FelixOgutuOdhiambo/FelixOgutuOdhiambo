@@ -2,7 +2,7 @@
 
 **Data Ecosystem Specialist · Aviation** — Data Engineering · Data Science · Business Intelligence
 
-Nairobi, Kenya · Open to senior data and analytics roles internationally (GCC, Europe, remote)
+Nairobi, Kenya · Open to senior data and analytics roles
 
 I build the data foundations and decision products airlines run on. Over 5½ years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
 
@@ -19,10 +19,10 @@ I build the data foundations and decision products airlines run on. Over 5½ yea
 
 ## Selected results
 
-- **Jambojet:** analyse 3M+ passenger, booking, schedule and operational records a year; forecasting and scenario models improved scheduling efficiency by **15%**; automated Power BI reporting cut turnaround by **40%+**.
+- **Jambojet:** analyse 10M+ passenger, booking, schedule and operational records a year; forecasting and scenario models improved scheduling efficiency by **15%**; automated Power BI reporting cut turnaround by **40%+**.
 - **Jambojet:** OTP and turnaround analytics contributed to a **5%** on-time performance gain and **7%** faster turnarounds.
 - **CORSIA lead** at Astral Aviation and Jambojet: emissions monitoring, reporting, training and industry talks.
-- **Astral Aviation:** reporting turnaround **−35%**, reporting accuracy **+20%**, manual reporting work **−40%**, load-sheet preparation **−30 minutes per flight**.
+- **Astral Aviation:** 5M+ operational records a year; reporting turnaround **−35%**, reporting accuracy **+20%**, manual reporting work **−40%**, load-sheet preparation **−30 minutes per flight**.
 - **Jambojet Magenta Awards 2026:** 1st Runner-Up, *Above and Beyond* and *Magenta Innovator*.
 
 ## Selected project
