@@ -1,61 +1,50 @@
 # Felix Ogutu Odhiambo
 
-## Data Science and Data Ecosystem Specialist
+**Data Ecosystem Specialist · Aviation** — Data Engineering · Data Science · Business Intelligence
 
-**Aviation Data, Analytics and Strategy Specialist**
+Nairobi, Kenya · Open to senior data and analytics roles internationally (GCC, Europe, remote)
 
-I connect data, statistics, platforms and business context to build analytical datasets, forecasts, dashboards and automated management reporting. My work spans data integration and validation, transformation, data quality, business intelligence and commercial and operational decision support.
+I build the data foundations and decision products airlines run on. Over 5½ years I have worked with data from flight operations, safety and maintenance through cargo, commercial and revenue management to network planning, so I design data that every stakeholder can trust and act on.
 
-**Nairobi, Kenya · Open to international relocation**
+[LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/) · [Email](mailto:felixogutu889@gmail.com) · [Repositories](https://github.com/FelixOgutuOdhiambo?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/felixogutuodhiambo/) · [Email](mailto:felixogutu889@gmail.com) · [Explore my repositories](https://github.com/FelixOgutuOdhiambo?tab=repositories)
+## What I do, end to end
 
-## Areas of experience
+| Stage | What I deliver | Tools |
+|---|---|---|
+| Collect & engineer | Pipelines that integrate airline systems into a governed lakehouse | Microsoft Fabric, PySpark, SQL |
+| Assure quality | Validation rules, reconciliation, data governance | SQL, Python, R |
+| Model & forecast | Demand forecasting, scenario analysis, regression, clustering | Python, R |
+| Decide | KPI frameworks, semantic models, executive dashboards, automated reporting | Power BI, DAX, Power Query, Power Automate |
 
-- **Data and BI:** Integrate and validate data, develop KPIs, build dashboards and automate management reporting to support commercial and operational decisions.
-- **Forecasting and scenario analysis:** Evaluate demand, seasonal patterns and planning scenarios; analyse route performance and profitability, bookings and fares.
-- **Network, fleet and schedule planning:** Develop and maintain short-, medium- and long-term schedules, including planning horizons of approximately **nine months**. Assess frequency, capacity and aircraft utilisation to support fleet and schedule optimisation.
-- **Commercial and operational analysis:** Support route-launch and route-development business cases through competitive and market analysis; investigate operational disruptions and delays.
+## Selected results
 
-I've collaborated with **Commercial, Revenue Management, Finance, Operations, Maintenance, Marketing and leadership teams**, connecting analytical work with planning constraints and business decisions.
+- **Jambojet:** analyse 3M+ passenger, booking, schedule and operational records a year; forecasting and scenario models improved scheduling efficiency by **15%**; automated Power BI reporting cut turnaround by **40%+**.
+- **Jambojet:** OTP and turnaround analytics contributed to a **5%** on-time performance gain and **7%** faster turnarounds.
+- **CORSIA lead** at Astral Aviation and Jambojet: emissions monitoring, reporting, training and industry talks.
+- **Astral Aviation:** reporting turnaround **−35%**, reporting accuracy **+20%**, manual reporting work **−40%**, load-sheet preparation **−30 minutes per flight**.
+- **Jambojet Magenta Awards 2026:** 1st Runner-Up, *Above and Beyond* and *Magenta Innovator*.
 
 ## Selected project
 
 ### [European Aviation CO₂ Emissions Analytics](https://github.com/FelixOgutuOdhiambo/european-aviation-emissions)
 
-A Microsoft Fabric and Power BI project exploring European aviation emissions and flight activity using EUROCONTROL data.
-
-- Modular PySpark ingestion, cleaning, enrichment and Lakehouse workflows.
-- A documented semantic model and Power BI report.
-- Country-level comparisons, monthly trends and CO₂ per flight.
+End-to-end Microsoft Fabric pipeline and Power BI report on European aviation CO₂ using EUROCONTROL data: PySpark ingestion and cleaning, a Lakehouse, a documented semantic model, and country, monthly and per-flight views.
 
 **Stack:** Microsoft Fabric · PySpark · SQL · Power BI
 
 ## Tools and systems
 
-**Data and statistics:** SQL / T-SQL · Python · R · SPSS  
-**Platforms and BI:** Microsoft Fabric · PySpark · Power BI · Power Query · DAX  
-**Reporting and visualisation:** Advanced Excel / VBA · Tableau · IBM Cognos Analytics · Power Automate  
-**Airline systems:** Zulu · Wingtrac · SkySpeed  
-**Development:** Git · GitHub · VS Code
+**Data & statistics:** SQL / T-SQL · Python · R · SPSS  
+**Platforms & BI:** Microsoft Fabric · PySpark · Power BI · Power Query · DAX · Tableau · Power Automate · Advanced Excel / VBA  
+**Airline systems:** SkySpeed · Zulu · Wingtrac  
+**Engineering practice:** Git · GitHub · VS Code
 
-## Employment
+## Experience
 
-**Jambojet — Network Data Scientist / Network Analyst**  
-Dec 2023–Present · Nairobi, Kenya
+**Jambojet** — Network Data Scientist / Network Analyst · Dec 2023–present · Nairobi  
+**Astral Aviation** — Data Analyst · Sep 2021–Nov 2023 · Data Analyst Intern · May–Aug 2021 · Nairobi
 
-Network planning, schedule analysis, forecasting, route and commercial analysis, and reporting automation.
+## Education & certifications
 
-**Astral Aviation — Data Analyst**  
-Sep 2021–Nov 2023 · Nairobi, Kenya
-
-Flight operations, cargo, fuel and sustainability analytics. Automated weekly reporting to save **10 hours per week** and improved load-sheet preparation to save **30 minutes per flight**.
-
-## Education and development
-
-**B.A.Sc. in Statistics** — Mount Kenya University  
-**Network, Fleet and Schedule Planning** — IATA Training
-
-## Learning resources
-
-[Power BI visuals with HTML & DAX](https://github.com/FelixOgutuOdhiambo/Power-BI-Visuals-HTML-DAX-) is a fork of [Fasaclox’s original project](https://github.com/Fasaclox/Power-BI-Visuals-Using-Claude-AI-HTML-DAX), retained as a reference for custom visuals and field-parameter techniques.
+B.A.Sc. Statistics, Mount Kenya University · IATA Network, Fleet & Schedule Planning · Google Data Analytics Professional Certificate · Microsoft Fabric Analyst in a Day
